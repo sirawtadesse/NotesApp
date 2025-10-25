@@ -5,7 +5,7 @@
   <i>A clean, responsive, and dynamic web app built using the classic Client–Server Architecture.</i>
 </p>
 
----
+<hr>
 
 <!-- Badges -->
 <p align="center">
@@ -15,33 +15,56 @@
   <img src="https://img.shields.io/badge/License-MIT-red?style=for-the-badge">
 </p>
 
----
+<hr>
 
 <!-- Animated GIF Banner -->
 <p align="center">
   <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbTRrNmpnYzF4dXBmNXY2cml6eGpyajFmd3U4dnhjcnptemZqYXZoeCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/JtBZm77RW5YVO/giphy.gif" width="700" alt="Coding Animation">
 </p>
 
----
+<hr>
 
-## 🌐 Overview
-This project demonstrates a **modern full-stack web app** using **ASP.NET Core Web API** for the backend and **HTML/CSS/JavaScript** for the frontend.  
-It’s designed to be **responsive, animated, and fast**, showcasing how front- and back-end components interact seamlessly.
+<!-- Overview -->
+<h2>🌐 Overview</h2>
+<p>This project demonstrates a <b>modern full-stack web app</b> using <b>ASP.NET Core Web API</b> for the backend and <b>HTML/CSS/JavaScript</b> for the frontend. It’s designed to be <b>responsive, animated, and fast</b>, showcasing how front- and back-end components interact seamlessly.</p>
 
----
+<hr>
 
-## 🧩 Tech Stack
-| Layer | Technology | Description |
-|-------|------------|-------------|
-| 🧠 **Backend** | **C# / ASP.NET Core** | Handles routing, API endpoints, authentication, and business logic |
-| 🎨 **Frontend** | **HTML, CSS, JavaScript** | Provides a responsive and animated user interface |
-| 🔐 **Auth** | **Cookie-Based Authentication** | Keeps users logged in securely |
-| 💾 **Storage** | **In-Memory (List\<T\>)** | Temporary, fast data handling for demo purposes |
+<!-- Tech Stack -->
+<h2>🧩 Tech Stack</h2>
+<table>
+  <tr>
+    <th>Layer</th>
+    <th>Technology</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>🧠 <b>Backend</b></td>
+    <td><b>C# / ASP.NET Core</b></td>
+    <td>Handles routing, API endpoints, authentication, and business logic</td>
+  </tr>
+  <tr>
+    <td>🎨 <b>Frontend</b></td>
+    <td><b>HTML, CSS, JavaScript</b></td>
+    <td>Provides a responsive and animated user interface</td>
+  </tr>
+  <tr>
+    <td>🔐 <b>Auth</b></td>
+    <td>Cookie-Based Authentication</td>
+    <td>Keeps users logged in securely</td>
+  </tr>
+  <tr>
+    <td>💾 <b>Storage</b></td>
+    <td>In-Memory (List&lt;T&gt;)</td>
+    <td>Temporary, fast data handling for demo purposes</td>
+  </tr>
+</table>
 
----
+<hr>
 
-## ⚙️ How to Run
-```bash
+<!-- How to Run -->
+<h2>⚙️ How to Run</h2>
+<pre>
 # 1️⃣ Navigate to the project folder
 cd MyWebApp
 
@@ -50,25 +73,22 @@ dotnet restore
 
 # 3️⃣ Run the application
 dotnet run
+</pre>
 
-🔑 Sample Login Credentials
-| Username | Password  |
-| -------- | --------- |
-| user1    | password1 |
-| user2    | password2 |
+<h3>🔑 Sample Login Credentials</h3>
+<table>
+  <tr><th>Username</th><th>Password</th></tr>
+  <tr><td>user1</td><td>password1</td></tr>
+  <tr><td>user2</td><td>password2</td></tr>
+</table>
 
-📝 Notes on Architecture & Design
+<h3>📝 Notes on Architecture & Design</h3>
+<ul>
+  <li>Uses <b>Client–Server Architecture</b> for clear separation of concerns.</li>
+  <li>Backend handles data and logic; frontend handles UI, animations, and interactions.</li>
+  <li>In-Memory storage is used for simplicity; can be replaced with a database in production.</li>
+  <li>Fully responsive design for desktop and mobile devices.</li>
+  <li>Animated UI elements enhance user experience.</li>
+</ul>
 
-Client–Server Architecture ensures clear separation of concerns:
-
-Backend (API) handles data and logic
-
-Frontend handles UI, animations, and interactions
-
-In-Memory Storage is used for simplicity; can be replaced with a database for production
-
-Fully responsive design for desktop and mobile devices
-
-Animated UI elements to enhance user experience
-
-<p align="center"> Made with ❤️ by <b>SirawDev</b> </p>
+<p align="center">Made with ❤️ by <b>SirawDev</b></p>
