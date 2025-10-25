@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes App</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div id="auth-container">
+            <div class="form-container" id="login-container">
+                <h2>Login</h2>
+                <form id="login-form">
+                    <input type="text" id="username" placeholder="Username" required>
+                    <input type="password" id="password" placeholder="Password" required>
+                    <button type="submit">Login</button>
+                </form>
+            </div>
+        </div>
+
+        <div id="notes-container" class="hidden">
+            <div class="header">
+                <h2>My Notes</h2>
+                <button id="logout-btn">Logout</button>
+            </div>
+            <div id="note-form-container">
+                <h3>Create a new note</h3>
+                <form id="note-form">
+                    <input type="text" id="note-title" placeholder="Title" required>
+                    <textarea id="note-content" placeholder="Content" required></textarea>
+                    <button type="submit">Create Note</button>
+                </form>
+            </div>
+            <div id="notes-list-container">
+                <h3>Your Notes</h3>
+                <div id="notes-list"></div>
+            </div>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
